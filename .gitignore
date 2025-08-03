@@ -1,0 +1,14 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Node dependencies (if using Tailwind CLI or PostCSS)
+node_modules/
+
+# Output files (optional, based on your project)
+dist/
+build/
